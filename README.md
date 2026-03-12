@@ -1,36 +1,94 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Antoine Dubos - Refonte Vitrine
 
-## Getting Started
+Refonte du site vitrine vers une stack gratuite: `Next.js` + `Sanity` + `GitHub` + `Vercel`.
 
-First, run the development server:
+## Stack
+
+- Frontend: Next.js (App Router)
+- CMS: Sanity Studio embarque sur `/studio`
+- Formulaire: API route Next.js + Resend
+- SEO: sitemap et robots automatiques
+- Tests: Vitest
+- CI: GitHub Actions (`lint`, `test`, `build`)
+
+## Routes publiques preservees
+
+- `/`
+- `/home` (redirection vers `/`)
+- `/services-5`
+- `/projects-8`
+- `/projects-8-1`
+- `/projects-8-2`
+- `/pédagogie`
+- `/backing-tracks`
+- `/album-resviews`
+- `/real-book`
+- `/old-devil-moon`
+- `/silent-night`
+- `/have-you-met-miss-jones`
+- `/boogie-down`
+- `/groovin-high`
+- `/exercices`
+- `/blog`
+- `/blog/categories/:slug`
+- `/post/:slug`
+
+## Demarrage local
 
 ```bash
+npm install
+cp .env.example .env.local
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Variables d'environnement
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Voir `.env.example`.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Variables critiques:
 
-## Learn More
+- `SANITY_PROJECT_ID`, `SANITY_DATASET`
+- `SANITY_READ_TOKEN`, `SANITY_PREVIEW_SECRET` (preview brouillons)
+- `RESEND_API_KEY`, `CONTACT_TO_EMAIL` (formulaire)
 
-To learn more about Next.js, take a look at the following resources:
+## Seed Sanity (migration initiale)
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Le dossier `sanity/seed/seed.json` contient un seed de base (pages, portfolio, tracks, 2 posts).
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+```bash
+SANITY_PROJECT_ID=xxx SANITY_DATASET=production SANITY_WRITE_TOKEN=xxx npm run sanity:seed
+```
 
-## Deploy on Vercel
+## Preview brouillons Sanity
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+- Activer preview: `/api/draft?secret=<SANITY_PREVIEW_SECRET>&slug=/`
+- Desactiver preview: `/api/draft/disable`
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Studio Sanity
+
+- URL: `/studio`
+- Les schemas disponibles:
+  - `globalSettings`
+  - `homePage`
+  - `bioPage`
+  - `servicesPage`
+  - `portfolioItem`
+  - `musicTrack`
+  - `blogPost`
+  - `contactSettings`
+
+## Tests / Qualite
+
+```bash
+npm run lint
+npm run test
+npm run build
+```
+
+## Deploiement Vercel
+
+1. Push sur GitHub.
+2. Import du repo dans Vercel.
+3. Definir les variables d'env de `.env.example`.
+4. Deployer sur URL preview.
+5. Basculer le domaine custom plus tard (quand acces DNS disponible).

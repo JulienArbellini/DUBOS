@@ -1,66 +1,80 @@
-import Image from "next/image";
-import styles from "./page.module.css";
+import Link from "next/link";
+import { draftMode } from "next/headers";
+import { ContactForm } from "@/components/contact-form";
+import {
+  getBlogPosts,
+  getContactSettings,
+  getGlobalSettings,
+} from "@/lib/content";
 
-export default function Home() {
+export default async function HomePage() {
+  const preview = (await draftMode()).isEnabled;
+  const [settings, blogPosts, contact] = await Promise.all([
+    getGlobalSettings(preview),
+    getBlogPosts(preview),
+    getContactSettings(preview),
+  ]);
+
+  const latestPosts = blogPosts.slice(0, 2);
+
   return (
-    <div className={styles.page}>
-      <main className={styles.main}>
-        <Image
-          className={styles.logo}
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className={styles.intro}>
-          <h1>To get started, edit the page.tsx file.</h1>
-          <p>
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
+    <div className="home-page">
+      <section className="home-hero">
+        <div className="home-hero-overlay">
+          <h1 className="home-wordmark">
+            <span>ANTOINE</span>
+            <span className="accent">DUBOS</span>
+          </h1>
+          <p className="home-subline">{settings.heroTagline}</p>
+          <div className="home-socials">
+            {contact.socials.slice(0, 3).map((social) => (
+              <a
+                key={`${social.label}-${social.url}`}
+                href={social.url}
+                target="_blank"
+                rel="noreferrer"
+                aria-label={social.label}
+                className={`home-social ${social.label.toLowerCase()}`}
+              >
+                {social.label.slice(0, 1).toUpperCase()}
+              </a>
+            ))}
+          </div>
         </div>
-        <div className={styles.ctas}>
-          <a
-            className={styles.primary}
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className={styles.logo}
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
-            />
-            Deploy Now
-          </a>
-          <a
-            className={styles.secondary}
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
+      </section>
+
+      <section className="home-content">
+        <div className="home-blog-wrap">
+          <div className="home-post-column">
+            {latestPosts.map((post) => (
+              <article key={post._id} className="home-post-card">
+                <p className="home-post-meta">
+                  Antoine Dubos · {new Date(post.publishedAt).toLocaleDateString("fr-FR")} ·{" "}
+                  {post.readingTimeMinutes} min de lecture
+                </p>
+                <h2>
+                  <Link href={`/post/${post.slug}`}>{post.title}</Link>
+                </h2>
+                <p>{post.excerpt}</p>
+              </article>
+            ))}
+          </div>
+
+          <aside className="home-side-nav" aria-label="Liens rapides">
+            <Link href="/blog" className="active">
+              BLOG
+            </Link>
+            <Link href="/album-resviews">BIO</Link>
+          </aside>
         </div>
-      </main>
+      </section>
+
+      <section className="home-contact" id="contact">
+        <div className="home-contact-card">
+          <h2>Contactez-moi</h2>
+          <ContactForm variant="minimal" />
+        </div>
+      </section>
     </div>
   );
 }

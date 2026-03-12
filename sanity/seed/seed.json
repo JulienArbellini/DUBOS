@@ -1,0 +1,401 @@
+[
+  {
+    "_id": "globalSettings",
+    "_type": "globalSettings",
+    "siteName": "Antoine Dubos",
+    "siteDescription": "Site personnel d'Antoine Dubos, compositeur, arrangeur et pianiste.",
+    "logoTop": "antoine",
+    "logoBottom": "dubos",
+    "heroTagline": "COMPOSITEUR | Arrangeur | pianiste",
+    "navLinks": [
+      { "_type": "object", "label": "HOME", "href": "/" },
+      { "_type": "object", "label": "BIO", "href": "/album-resviews" },
+      { "_type": "object", "label": "BLOG", "href": "/blog" },
+      { "_type": "object", "label": "MUSIC", "href": "/projects-8" },
+      { "_type": "object", "label": "SERVICES", "href": "/services-5" },
+      { "_type": "object", "label": "PEDAGOGIE", "href": "/pédagogie" },
+      { "_type": "object", "label": "BOUTIQUE", "href": "/category/all-products" },
+      { "_type": "object", "label": "CONTACT", "href": "/#contact" }
+    ],
+    "socialLinks": [
+      {
+        "_type": "object",
+        "label": "TikTok",
+        "url": "https://www.tiktok.com"
+      },
+      {
+        "_type": "object",
+        "label": "YouTube",
+        "url": "https://www.youtube.com/channel/UCCIH9MAi_3iK4ENQxkIvOjQ"
+      },
+      {
+        "_type": "object",
+        "label": "Instagram",
+        "url": "https://www.instagram.com/"
+      }
+    ]
+  },
+  {
+    "_id": "homePage",
+    "_type": "homePage",
+    "heroTitle": "ANTOINE DUBOS",
+    "heroSubtitle": "Compositeur, arrangeur et pianiste a Paris",
+    "heroDescription": "Musique originale, arrangements jazz, pedagogie et ressources musicales.",
+    "featuredPortfolioSlugs": [
+      "salamandres",
+      "scorelive-contest",
+      "lions-walk",
+      "everybodys-song-but-my-own"
+    ]
+  },
+  {
+    "_id": "bioPage",
+    "_type": "bioPage",
+    "title": "Biographie",
+    "intro": "Antoine Dubos est un pianiste, arrangeur et compositeur base a Paris.",
+    "heroImageUrl": "https://static.wixstatic.com/media/f9bf7e_f351da1fc0a14145974c4ea7cd61a3ea~mv2.jpg/v1/fill/w_508,h_676,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/IMG_1549_JPG.jpg",
+    "body": [
+      {
+        "_type": "block",
+        "children": [
+          {
+            "_type": "span",
+            "text": "Il se specialise en orchestration jazz en etudiant les arrangements de Quincy Jones sous la direction de Laurent Cugny."
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "children": [
+          {
+            "_type": "span",
+            "text": "Il devient pianiste du Big Band GPSO en 2020 et developpe en parallele des projets de musique a l'image et de pedagogie."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "servicesPage",
+    "_type": "servicesPage",
+    "title": "Services proposes",
+    "intro": "Accompagnement sur mesure pour les projets musicaux, la composition et la progression instrumentale.",
+    "services": [
+      {
+        "_type": "object",
+        "title": "Cours de piano",
+        "description": "Travail technique, harmonie, improvisation et repertoire adapte au niveau de l'eleve."
+      },
+      {
+        "_type": "object",
+        "title": "Composition",
+        "description": "Creation de musiques originales pour video, communication et projets artistiques."
+      },
+      {
+        "_type": "object",
+        "title": "Cours d'arrangement / orchestration jazz",
+        "description": "Methodologie concrete sur voicings, ecriture d'ensemble et orchestrations modernes."
+      },
+      {
+        "_type": "object",
+        "title": "Sideman piano jazz",
+        "description": "Intervention en concert, enregistrement et accompagnement de formations jazz."
+      }
+    ],
+    "ctaTitle": "Obtenir un devis gratuitement"
+  },
+  {
+    "_id": "contactSettings",
+    "_type": "contactSettings",
+    "recipientEmail": "contact@antoine-music.com",
+    "publicEmail": "contact@antoine-music.com",
+    "socials": [
+      {
+        "_type": "object",
+        "label": "TikTok",
+        "url": "https://www.tiktok.com"
+      },
+      {
+        "_type": "object",
+        "label": "YouTube",
+        "url": "https://www.youtube.com/channel/UCCIH9MAi_3iK4ENQxkIvOjQ"
+      },
+      {
+        "_type": "object",
+        "label": "Instagram",
+        "url": "https://www.instagram.com/"
+      }
+    ]
+  },
+  {
+    "_id": "portfolio-salamandres",
+    "_type": "portfolioItem",
+    "title": "Salamandres",
+    "slug": { "_type": "slug", "current": "salamandres" },
+    "category": "musique-image",
+    "summary": "Realisation : Thomas Palmer - Musique originale : Antoine Dubos.",
+    "credits": ["Realisation : Thomas Palmer", "Musique originale : Antoine Dubos"],
+    "imageUrl": "https://static.wixstatic.com/media/f9bf7e_bc5c4c5117be44d4b5153de6f1abd6fef002.jpg/v1/fill/w_960,h_540,enc_auto/file.jpeg"
+  },
+  {
+    "_id": "portfolio-scorelive",
+    "_type": "portfolioItem",
+    "title": "Scorelive Contest",
+    "slug": { "_type": "slug", "current": "scorelive-contest" },
+    "category": "musique-image",
+    "summary": "Proposition de musique a l'image dans un contexte concours.",
+    "credits": ["Scorelive Contest"],
+    "imageUrl": "https://static.wixstatic.com/media/f9bf7e_b15d08ed19134c4aa5873fc9314849f1f002.jpg/v1/fill/w_960,h_540,enc_auto/file.jpeg"
+  },
+  {
+    "_id": "portfolio-lions-walk",
+    "_type": "portfolioItem",
+    "title": "Lions Walk",
+    "slug": { "_type": "slug", "current": "lions-walk" },
+    "category": "musique-image",
+    "summary": "Morceau original pour sequence cinematographique.",
+    "credits": ["Musique originale : Antoine Dubos"],
+    "imageUrl": "https://static.wixstatic.com/media/f9bf7e_b7da9fe9ec36444ca6acbf7488cc94dff002.jpg/v1/fill/w_960,h_540,enc_auto/file.jpeg"
+  },
+  {
+    "_id": "portfolio-everybody",
+    "_type": "portfolioItem",
+    "title": "Everybody's Song But My Own",
+    "slug": { "_type": "slug", "current": "everybodys-song-but-my-own" },
+    "category": "jazz-records",
+    "summary": "Compositeur : Kenny Wheeler.",
+    "credits": [
+      "Compositeur : Kenny Wheeler",
+      "Lisa Flandson - chant",
+      "Antoine Dubos - piano",
+      "Manuel Chevrier - contrebasse",
+      "Cyprien Chalupczak - batterie"
+    ],
+    "imageUrl": "https://static.wixstatic.com/media/f9bf7e_a68c68d82aef4c6eb7012707a850cf76f002.jpg/v1/fill/w_960,h_540,enc_auto/file.jpeg"
+  },
+  {
+    "_id": "portfolio-body-soul",
+    "_type": "portfolioItem",
+    "title": "Body And Soul",
+    "slug": { "_type": "slug", "current": "body-and-soul" },
+    "category": "jazz-records",
+    "summary": "Compositeur : Johnny Green.",
+    "credits": ["Compositeur : Johnny Green", "Ignacio Candileri - contrebasse"],
+    "imageUrl": "https://static.wixstatic.com/media/f9bf7e_23efa044b19c4f39a091f738c75d80e9f002.jpg/v1/fill/w_960,h_540,enc_auto/file.jpeg"
+  },
+  {
+    "_id": "music-pedagogie",
+    "_type": "musicTrack",
+    "title": "Pedagogie",
+    "slug": { "_type": "slug", "current": "pédagogie" },
+    "description": "Playlists et morceaux de reference pour les eleves.",
+    "resources": [
+      { "_type": "object", "label": "Sugar" },
+      { "_type": "object", "label": "Happy People" },
+      { "_type": "object", "label": "Isn't She Lovely" }
+    ],
+    "body": [
+      {
+        "_type": "block",
+        "children": [{ "_type": "span", "text": "Ressources pedagogiques editables depuis le Studio." }]
+      }
+    ]
+  },
+  {
+    "_id": "music-backing-tracks",
+    "_type": "musicTrack",
+    "title": "Backing Tracks",
+    "slug": { "_type": "slug", "current": "backing-tracks" },
+    "description": "Bases d'entrainement pour improvisation.",
+    "resources": [
+      { "_type": "object", "label": "Blues" },
+      { "_type": "object", "label": "II-V-I" }
+    ],
+    "body": [
+      {
+        "_type": "block",
+        "children": [{ "_type": "span", "text": "Page dediee aux tracks de pratique." }]
+      }
+    ]
+  },
+  {
+    "_id": "music-real-book",
+    "_type": "musicTrack",
+    "title": "Real Book",
+    "slug": { "_type": "slug", "current": "real-book" },
+    "description": "Selection de documents et standards.",
+    "resources": [
+      { "_type": "object", "label": "557 Standards - Swing to Bop.pdf" },
+      { "_type": "object", "label": "The Colorado Cookbook.PDF" },
+      { "_type": "object", "label": "Real-Book-Vol-2 copie.pdf" },
+      { "_type": "object", "label": "Real-Book-Vol-1 copie.pdf" }
+    ],
+    "body": [
+      {
+        "_type": "block",
+        "children": [{ "_type": "span", "text": "Ressources de repertoire et documents de travail." }]
+      }
+    ]
+  },
+  {
+    "_id": "music-old-devil-moon",
+    "_type": "musicTrack",
+    "title": "Old Devil Moon",
+    "slug": { "_type": "slug", "current": "old-devil-moon" },
+    "description": "Materiel de travail par pupitre.",
+    "resources": [
+      { "_type": "object", "label": "Piano/Basse" },
+      { "_type": "object", "label": "Sax tenor" },
+      { "_type": "object", "label": "Sax alto" },
+      { "_type": "object", "label": "Trompette" }
+    ],
+    "body": [
+      {
+        "_type": "block",
+        "children": [{ "_type": "span", "text": "Ressources d'arrangement et parties instrumentales." }]
+      }
+    ]
+  },
+  {
+    "_id": "music-silent-night",
+    "_type": "musicTrack",
+    "title": "Silent Night",
+    "slug": { "_type": "slug", "current": "silent-night" },
+    "description": "Arrangement autour du standard de Noel.",
+    "resources": [],
+    "body": [
+      {
+        "_type": "block",
+        "children": [{ "_type": "span", "text": "Page editable pour publier les ressources du morceau." }]
+      }
+    ]
+  },
+  {
+    "_id": "music-have-you-met-miss-jones",
+    "_type": "musicTrack",
+    "title": "Have You Met Miss Jones",
+    "slug": { "_type": "slug", "current": "have-you-met-miss-jones" },
+    "description": "Page de ressources dediees au standard.",
+    "resources": [],
+    "body": [
+      {
+        "_type": "block",
+        "children": [{ "_type": "span", "text": "Ajoutez exercices, liens et partitions depuis le CMS." }]
+      }
+    ]
+  },
+  {
+    "_id": "music-boogie-down",
+    "_type": "musicTrack",
+    "title": "Boogie Down",
+    "slug": { "_type": "slug", "current": "boogie-down" },
+    "description": "Supports de travail autour du morceau.",
+    "resources": [],
+    "body": [
+      {
+        "_type": "block",
+        "children": [{ "_type": "span", "text": "Contenu a enrichir progressivement." }]
+      }
+    ]
+  },
+  {
+    "_id": "music-groovin-high",
+    "_type": "musicTrack",
+    "title": "Groovin' High",
+    "slug": { "_type": "slug", "current": "groovin-high" },
+    "description": "Ressources d'etude pour ce standard bebop.",
+    "resources": [],
+    "body": [
+      {
+        "_type": "block",
+        "children": [{ "_type": "span", "text": "Ajoutez les supports pedagogiques de Groovin' High." }]
+      }
+    ]
+  },
+  {
+    "_id": "music-exercices",
+    "_type": "musicTrack",
+    "title": "Exercices",
+    "slug": { "_type": "slug", "current": "exercices" },
+    "description": "Collection d'exercices techniques et de licks.",
+    "resources": [
+      { "_type": "object", "label": "How High The Moon - Toboggan" },
+      { "_type": "object", "label": "How High The Moon - T + licks" },
+      { "_type": "object", "label": "II-V-I Licks" },
+      { "_type": "object", "label": "Santa Claus - Solo" },
+      { "_type": "object", "label": "F blues exo" }
+    ],
+    "body": [
+      {
+        "_type": "block",
+        "children": [{ "_type": "span", "text": "Ressources d'entrainement et exercices a enrichir." }]
+      }
+    ]
+  },
+  {
+    "_id": "blog-quincy-jones",
+    "_type": "blogPost",
+    "title": "l'incontournable Quincy jones",
+    "slug": { "_type": "slug", "current": "l-incontournable-quincy-jones" },
+    "excerpt": "A l'occasion de la sortie de son nouveau livre 12 Notes: On Life and Creativity, retour sur le parcours de Quincy Jones.",
+    "seoDescription": "Article blog sur le parcours et l'heritage musical de Quincy Jones.",
+    "publishedAt": "2022-04-08T14:34:00.397Z",
+    "author": "Antoine Dubos",
+    "categories": ["jazz"],
+    "readingTimeMinutes": 4,
+    "coverImageUrl": "https://static.wixstatic.com/media/f9bf7e_10121b5077614c368637053be41c8c8a~mv2.jpg",
+    "body": [
+      {
+        "_type": "block",
+        "children": [
+          {
+            "_type": "span",
+            "text": "Quincy Jones a marque plusieurs generations de musiciens avec son approche de l'arrangement, de la production et de la direction artistique."
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "children": [
+          {
+            "_type": "span",
+            "text": "Dans cet article, Antoine Dubos revient sur les grands jalons de sa carriere et sur l'influence de Quincy Jones dans son propre parcours d'arrangeur."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "blog-hollywood-logos",
+    "_type": "blogPost",
+    "title": "hollywood et ses logos musciaux",
+    "slug": { "_type": "slug", "current": "hollywood-et-ses-logo-musciaux" },
+    "excerpt": "Retranscription de la premiere video YouTube d'Antoine Dubos autour des logos musicaux d'Hollywood.",
+    "seoDescription": "Article sur les logos musicaux d'Hollywood et leur impact narratif.",
+    "publishedAt": "2022-03-30T15:42:22.777Z",
+    "author": "Antoine Dubos",
+    "categories": ["histoires-et-anecdotes"],
+    "readingTimeMinutes": 3,
+    "coverImageUrl": "https://i.ytimg.com/vi/rty3u6E6ERA/maxresdefault.jpg",
+    "body": [
+      {
+        "_type": "block",
+        "children": [
+          {
+            "_type": "span",
+            "text": "Ce post est une retranscription de la premiere video YouTube sortie en novembre 2020."
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "children": [
+          {
+            "_type": "span",
+            "text": "La video de reference est disponible ici : https://www.youtube.com/watch?v=rty3u6E6ERA&t=128s."
+          }
+        ]
+      }
+    ]
+  }
+]
